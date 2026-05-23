@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎵 Bitsongs
 
 A fully functional iOS music player that streams real music from the internet.
@@ -194,3 +195,7 @@ python -m py_compile app.py recommendation/*.py
 ## 📝 License
 
 Personal project — for personal use only.
+=======
+# Daydreamin
+🚀 A modern responsive web application built with modern web technologies.
+>>>>>>> a6e07416e972c14cb871bcaaf1c67056905c69b9
